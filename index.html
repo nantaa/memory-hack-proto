@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Memory Hack – Browser Prototype</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="app">
+        <header class="app-header">
+            <h1>Memory Hack – Prototype</h1>
+            <p class="tagline">A small slice of a puzzle game that lies to you.</p>
+        </header>
+
+        <section class="status-panel">
+            <p id="status">Press <strong>Start Round</strong> to begin.</p>
+            <p id="roundInfo">Round: 0 · Fail streak: 0</p>
+        </section>
+
+        <section class="hud">
+            <h2>Legend</h2>
+            <p id="legendText">
+                Colors map directly to buttons. Repeat the sequence you see.
+            </p>
+        </section>
+
+        <section class="board" id="board">
+            <button class="tile tile-red" data-color="red" aria-label="Red tile"></button>
+            <button class="tile tile-blue" data-color="blue" aria-label="Blue tile"></button>
+            <button class="tile tile-green" data-color="green" aria-label="Green tile"></button>
+            <button class="tile tile-yellow" data-color="yellow" aria-label="Yellow tile"></button>
+        </section>
+
+        <section class="controls">
+            <button id="startBtn">Start Round</button>
+        </section>
+
+        <section class="log" id="log" aria-live="polite" aria-label="System log"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
